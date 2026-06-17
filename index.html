@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>هدية أيمن من براء</title>
+
+<style>
+
+*{
+box-sizing:border-box;
+font-family:tahoma;
+}
+
+body{
+margin:0;
+height:100vh;
+overflow:hidden;
+background:linear-gradient(135deg,#0f172a,#1e3a8a);
+color:white;
+text-align:center;
+}
+
+
+.page{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+padding:25px;
+animation:show 1s;
+}
+
+
+.hide{
+display:none;
+}
+
+
+@keyframes show{
+from{
+opacity:0;
+transform:scale(.8);
+}
+to{
+opacity:1;
+transform:scale(1);
+}
+}
+
+
+
+h1{
+font-size:35px;
+text-shadow:0 0 15px white;
+}
+
+
+h2{
+font-size:25px;
+}
+
+
+p{
+font-size:21px;
+line-height:2;
+max-width:850px;
+}
+
+
+
+.circle{
+
+width:150px;
+height:150px;
+border-radius:50%;
+
+background:linear-gradient(45deg,#ffd700,#ff9900);
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+font-size:60px;
+font-weight:bold;
+color:black;
+
+margin:30px;
+
+box-shadow:0 0 40px gold;
+
+animation:pulse 3s infinite;
+
+}
+
+
+@keyframes pulse{
+
+50%{
+transform:scale(1.08);
+}
+
+}
+
+
+
+button{
+
+background:#ec4899;
+
+border:0;
+
+color:white;
+
+padding:15px 45px;
+
+font-size:22px;
+
+border-radius:50px;
+
+cursor:pointer;
+
+box-shadow:0 0 25px #ec4899;
+
+}
+
+
+
+button:hover{
+
+transform:scale(1.1);
+
+}
+
+
+
+
+/* الثلج الواقعي */
+
+.snow{
+
+position:absolute;
+
+top:-20px;
+
+background:white;
+
+border-radius:50%;
+
+opacity:.8;
+
+filter:blur(.5px);
+
+animation:snowfall linear infinite;
+
+}
+
+
+
+@keyframes snowfall{
+
+
+0%{
+transform:translateY(-20px) translateX(0);
+}
+
+
+50%{
+transform:translateY(50vh) translateX(40px);
+}
+
+
+100%{
+transform:translateY(110vh) translateX(-40px);
+}
+
+
+}
+
+
+
+.cake{
+
+font-size:90px;
+
+}
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+
+<div id="p1" class="page">
+
+
+<h1>
+مرحباً أيمن ❤️
+</h1>
+
+
+<h2>
+عندي رسالة خاصة لك من براء
+</h2>
+
+
+<div class="circle">
+18
+</div>
+
+
+<button onclick="next(1)">
+بوابة الوفاء
+</button>
+
+
+</div>
+
+
+
+
+
+<div id="p2" class="page hide">
+
+
+<h1>
+🎁 رسالة
+</h1>
+
+
+<p>
+
+اليوم يوم مميز لشخص مميز جداً.
+
+<br><br>
+
+لأن اليوم هو يوم ميلاد شخص عزيز على القلب.
+
+</p>
+
+
+<button onclick="next(2)">
+التالي
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+<div id="p3" class="page hide">
+
+
+<h1>
+إلى صديقي العزيز أيمن ❤️
+</h1>
+
+
+<p>
+
+كل عام وأنت بخير يا أيمن.
+
+أتمنى لك سنة مليئة بالسعادة والنجاح وتحقيق كل أحلامك.
+
+وأن تبقى الابتسامة لا تفارق وجهك أبداً.
+
+وجودك في حياتي شيء أعتز به.
+
+</p>
+
+
+<button onclick="next(3)">
+التالي
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+<div id="p4" class="page hide">
+
+
+<h1>
+ذكريات وصداقة 🤍
+</h1>
+
+
+<p>
+
+شكراً لأنك شخص رائع.
+
+أتمنى لك أياماً أجمل ومستقبلاً يليق بقلبك الطيب.
+
+عيد ميلاد سعيد يا أيمن.
+
+<br><br>
+
+مع خالص المحبة والتقدير
+
+<br>
+
+براء ❤️
+
+</p>
+
+
+<button onclick="next(4)">
+افتح الاحتفال
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+<div id="p5" class="page hide">
+
+
+<div class="cake">
+🎂
+</div>
+
+
+<h1>
+عيد ميلاد سعيد يا أيمن
+</h1>
+
+
+<p>
+
+كل عام وأنت بخير ❤️
+
+<br><br>
+
+أتمنى لك سنة مليئة بالفرح والنجاح.
+
+</p>
+
+
+<h2>
+من براء إلى أيمن 🤍
+</h2>
+
+
+<audio id="music" loop>
+
+<source src="music.mp3">
+
+</audio>
+
+
+</div>
+
+
+
+
+
+
+
+
+<script>
+
+
+function next(num){
+
+
+document.getElementById("p"+num)
+.classList.add("hide");
+
+
+document.getElementById("p"+(num+1))
+.classList.remove("hide");
+
+
+
+if(num==4){
+
+
+document.body.style.background=
+"linear-gradient(135deg,#111827,#475569)";
+
+
+document.getElementById("music").play();
+
+
+
+for(let i=0;i<120;i++){
+
+
+let s=document.createElement("div");
+
+
+s.className="snow";
+
+
+let size=Math.random()*8+3;
+
+
+s.style.width=size+"px";
+
+s.style.height=size+"px";
+
+
+s.style.left=
+Math.random()*100+"vw";
+
+
+s.style.animationDuration=
+(5+Math.random()*8)+"s";
+
+
+s.style.opacity=
+Math.random();
+
+
+document.body.appendChild(s);
+
+
+}
+
+
+
+}
+
+
+
+}
+
+
+
+</script>
+
+
+
+</body>
+</html>
